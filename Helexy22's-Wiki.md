@@ -1,0 +1,1 @@
+This document, my personal wiki which shares my skills mastered and knowledges learned. Reference [GeekPlux's Wiki](https://wiki.geekplux.com/),Will learnt [Spacemacs](https://github.com/syl20bnr/spacemacs) and discovered the [Org mode](http://orgmode.org/)
